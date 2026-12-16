@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TidyRule — Auto-Organize Windows Downloads by Source Website</title>
+  <style>
+    :root { --bg:#0f1115; --card:#191c23; --text:#eceef2; --muted:#8e95a5; --border:rgba(255,255,255,0.08); --accent:#5b8def; --green:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width:960px; margin:0 auto; padding:56px 24px 80px; }
+    .badge { display:inline-block; padding:5px 12px; border-radius:999px; font-size:13px; background:rgba(91,141,239,0.14); border:1px solid rgba(91,141,239,0.3); color:#8ab4ff; }
+    h1 { font-size:44px; line-height:1.15; margin:18px 0 14px; letter-spacing:-0.02em; }
+    .sub { font-size:18px; color:var(--muted); max-width:680px; line-height:1.6; }
+    .cta-row { display:flex; gap:14px; align-items:center; margin:30px 0 16px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:13px 24px; border-radius:9px; font-weight:600; text-decoration:none; font-size:15px; }
+    .btn-primary { background:var(--accent); color:#fff; }
+    .btn-ghost { background:var(--card); color:var(--text); border:1px solid var(--border); }
+    .price-note { color:var(--muted); font-size:14px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:42px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { margin:0 0 8px; font-size:17px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; line-height:1.6; }
+    .foot { margin-top:56px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; }
+    .foot a { color:var(--muted); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Native C++ · 650 KB · 100% Offline Windows 10/11</span>
+    <h1>Organize Windows Downloads<br/>by Where They Came From.</h1>
+    <p class="sub">Automatically sort invoices from Stripe, releases from GitHub, and installers into clean folders. Preview every move with Dry-Run. Revert any mistake in one click with Time-Machine Undo.</p>
+
+    <div class="cta-row">
+      <!-- Replace YOUR_STORE_PRODUCT_ID after Partner Center reservation -->
+      <a id="store-cta" class="btn btn-primary" href="https://apps.microsoft.com/detail/YOUR_STORE_PRODUCT_ID?cid=landing_direct">Get Free on Microsoft Store</a>
+      <a class="btn btn-ghost" href="#features">See How It Works</a>
+    </div>
+    <div class="price-note">Includes a 7-day free Pro Trial (no card required) · Free Lite forever (3 active rules + unlimited Undo) · Optional Lifetime Pro: $19.99 one-time, zero subscriptions.</div>
+
+    <div id="features" class="grid">
+      <div class="card">
+        <h3>Source Website Detection</h3>
+        <p>Reads the Windows NTFS Zone source domain saved by Chrome and Edge — no browser extension required, works across existing downloads.</p>
+      </div>
+      <div class="card">
+        <h3>Zero-Fear Dry-Run Preview</h3>
+        <p>See every planned destination before a single file moves. Hard-coded non-overwriting atomic moves guarantee your files are never deleted or clobbered.</p>
+      </div>
+      <div class="card">
+        <h3>Time-Machine Batch & Single Undo</h3>
+        <p>Every move is logged locally. Search moved files anytime and restore a whole batch or a single file back to its original path in milliseconds.</p>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>TidyRule · Local-First Windows Utility</span>
+      <span><a href="./privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="mailto:258929844@qq.com">Support</a></span>
+    </div>
+  </div>
+
+  <script>
+    // Pass Google Ads / Reddit campaign attribution (?cid= or ?utm_campaign=) cleanly into Microsoft Store Insights
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const cid = params.get("cid") || params.get("utm_campaign") || "landing_direct";
+      const safeCid = cid.replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 64) || "landing_direct";
+      const link = document.getElementById("store-cta");
+      if (link) {
+        const url = new URL(link.href);
+        url.searchParams.set("cid", safeCid);
+        link.href = url.toString();
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TidyRule — Privacy Policy</title>
+  <style>
+    :root { --bg:#0f1115; --card:#191c23; --text:#eceef2; --muted:#8e95a5; --border:rgba(255,255,255,0.08); --accent:#5b8def; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:760px; margin:56px auto; padding:0 24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px; }
+    h1 { margin-top:0; font-size:28px; }
+    h2 { font-size:18px; margin-top:26px; color:#fff; }
+    p, li { color:var(--muted); font-size:15px; }
+    a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>TidyRule Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 2026</p>
+      <p>TidyRule is a 100% local, offline Windows desktop application. We do not operate backend servers and we never collect, transmit, or sell your personal files or browsing history.</p>
+
+      <h2>1. Local File &amp; Metadata Access</h2>
+      <p>TidyRule accesses only the local NTFS folders that you explicitly select (such as your Downloads folder). To organize downloads by source website, TidyRule reads the host domain from the Windows <code>:Zone.Identifier</code> Alternate Data Stream locally on your device. Query strings and signed URL tokens are discarded and never stored or transmitted. When the optional PDF invoice scan setting is enabled, TidyRule inspects page 1 of local PDF files entirely offline in memory to detect invoice keywords; file contents never leave your device.</p>
+
+      <h2>2. Local Configuration &amp; Undo Journal</h2>
+      <p>Your sorting rules, preferences (including your local 7-day Pro Trial start timestamp), and Time-Machine Undo journal are stored strictly on your local disk under <code>%LOCALAPPDATA%\TidyRule\</code>. You can export, inspect, or delete these files at any time.</p>
+
+      <h2>3. Payments &amp; Licensing</h2>
+      <p>TidyRule includes a 7-day no-card Pro Trial, after which it automatically switches to Free Lite unless you choose the optional one-time Lifetime Pro upgrade. Optional one-time Pro upgrades are processed directly by Microsoft Store through native Windows Store billing APIs. TidyRule does not receive or store your credit card or payment account details.</p>
+
+      <h2>4. Contact</h2>
+      <p>For privacy or support inquiries, contact: <a href="mailto:258929844@qq.com">258929844@qq.com</a></p>
+    </div>
+  </div>
+</body>
+</html>
